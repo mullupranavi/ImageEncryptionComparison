@@ -7,7 +7,7 @@ import {
 } from "recharts";
 import "./App.css";
 
-const API = "http://127.0.0.1:8001";
+const API = "https://imageencryptioncomparison.onrender.com";
 function App() {
   const [file, setFile] = useState(null);
   const [preview, setPreview] = useState(null);
